@@ -1,0 +1,30 @@
+{
+  "day": 18,
+  "daysInPeriod": 30,
+  "sellers": [
+    {
+      "name": "Ana",
+      "target": 60000,
+      "sold": 55200,
+      "deals": 46
+    },
+    {
+      "name": "Bruno",
+      "target": 50000,
+      "sold": 39000,
+      "deals": 31
+    },
+    {
+      "name": "Carla",
+      "target": 45000,
+      "sold": 28800,
+      "deals": 24
+    },
+    {
+      "name": "Diego",
+      "target": 40000,
+      "sold": 20400,
+      "deals": 17
+    }
+  ]
+}
